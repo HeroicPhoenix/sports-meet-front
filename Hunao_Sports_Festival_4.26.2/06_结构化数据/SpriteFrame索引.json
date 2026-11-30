@@ -1,0 +1,4927 @@
+[
+  {
+    "name": "rule1",
+    "logical_path": "atlas/rule1/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/rule1.png",
+    "atlas_uuid": "7fa10102-68c2-4837-bf93-a5693ac2614c",
+    "rect": {
+      "x": 0,
+      "y": 0,
+      "width": 600,
+      "height": 1100
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 600,
+      "height": 1100
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "warning",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/warning.png",
+    "atlas_uuid": "111f02933",
+    "rect": {
+      "x": 3,
+      "y": 257,
+      "width": 126,
+      "height": 113
+    },
+    "offset": {
+      "x": 0,
+      "y": 0.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "circle_focus",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/circle_focus.png",
+    "atlas_uuid": "111f02933",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 248,
+      "height": 248
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_1_1",
+    "logical_path": "atlas/dice/dice_result_1_1/spriteFrame",
+    "output": "02_骰子/dice_result_1_1.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 903,
+      "y": 909,
+      "width": 58,
+      "height": 72
+    },
+    "offset": {
+      "x": -34.5,
+      "y": -96
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_8",
+    "logical_path": "atlas/dice/dice_8/spriteFrame",
+    "output": "02_骰子/dice_8.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 903,
+      "y": 687,
+      "width": 67,
+      "height": 75
+    },
+    "offset": {
+      "x": 6,
+      "y": 86.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_3",
+    "logical_path": "atlas/dice/dice_3/spriteFrame",
+    "output": "02_骰子/dice_3.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 903,
+      "y": 760,
+      "width": 66,
+      "height": 75
+    },
+    "offset": {
+      "x": 26.5,
+      "y": 92.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_1",
+    "logical_path": "atlas/dice/dice_1/spriteFrame",
+    "output": "02_骰子/dice_1.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 3,
+      "y": 939,
+      "width": 74,
+      "height": 81
+    },
+    "offset": {
+      "x": 32.5,
+      "y": 73.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "seat_4",
+    "logical_path": "atlas/seat/seat_4/spriteFrame",
+    "output": "04_地图与界面/座位标记/seat_4.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 904,
+      "y": 137,
+      "width": 128,
+      "height": 84
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_17",
+    "logical_path": "atlas/dice/dice_17/spriteFrame",
+    "output": "02_骰子/dice_17.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 396,
+      "y": 939,
+      "width": 76,
+      "height": 78
+    },
+    "offset": {
+      "x": -20.5,
+      "y": -69
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_32",
+    "logical_path": "atlas/animation/fireworks_32/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_32.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 578,
+      "y": 3,
+      "width": 484,
+      "height": 320
+    },
+    "offset": {
+      "x": 8.5,
+      "y": 0
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_20",
+    "logical_path": "atlas/animation/fireworks_20/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_20.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 3,
+      "y": 623,
+      "width": 568,
+      "height": 310
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_11",
+    "logical_path": "atlas/dice/dice_11/spriteFrame",
+    "output": "02_骰子/dice_11.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 478,
+      "y": 939,
+      "width": 71,
+      "height": 78
+    },
+    "offset": {
+      "x": -4,
+      "y": 57
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "map_move",
+    "logical_path": "atlas/map_move/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/map_move.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 904,
+      "y": 405,
+      "width": 126,
+      "height": 84
+    },
+    "offset": {
+      "x": -1,
+      "y": -3
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_18",
+    "logical_path": "atlas/dice/dice_18/spriteFrame",
+    "output": "02_骰子/dice_18.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 903,
+      "y": 832,
+      "width": 72,
+      "height": 71
+    },
+    "offset": {
+      "x": -24.5,
+      "y": -82.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_12",
+    "logical_path": "atlas/dice/dice_12/spriteFrame",
+    "output": "02_骰子/dice_12.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 83,
+      "y": 939,
+      "width": 69,
+      "height": 80
+    },
+    "offset": {
+      "x": -7,
+      "y": 40
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_7",
+    "logical_path": "atlas/dice/dice_7/spriteFrame",
+    "output": "02_骰子/dice_7.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 903,
+      "y": 613,
+      "width": 68,
+      "height": 78
+    },
+    "offset": {
+      "x": 10.5,
+      "y": 93
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "seat_2",
+    "logical_path": "atlas/seat/seat_2/spriteFrame",
+    "output": "04_地图与界面/座位标记/seat_2.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 904,
+      "y": 271,
+      "width": 128,
+      "height": 84
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_7",
+    "logical_path": "atlas/animation/fireworks_7/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_7.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 569,
+      "height": 316
+    },
+    "offset": {
+      "x": 0,
+      "y": -2
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_11",
+    "logical_path": "atlas/animation/fireworks_11/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_11.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 3,
+      "y": 325,
+      "width": 569,
+      "height": 292
+    },
+    "offset": {
+      "x": 0,
+      "y": -14
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_13",
+    "logical_path": "atlas/dice/dice_13/spriteFrame",
+    "output": "02_骰子/dice_13.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 903,
+      "y": 537,
+      "width": 70,
+      "height": 78
+    },
+    "offset": {
+      "x": -9.5,
+      "y": 20
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_2",
+    "logical_path": "atlas/dice/dice_2/spriteFrame",
+    "output": "02_骰子/dice_2.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 242,
+      "y": 939,
+      "width": 79,
+      "height": 72
+    },
+    "offset": {
+      "x": 30,
+      "y": 85
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "seat_5",
+    "logical_path": "atlas/seat/seat_5/spriteFrame",
+    "output": "04_地图与界面/座位标记/seat_5.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 904,
+      "y": 3,
+      "width": 128,
+      "height": 85
+    },
+    "offset": {
+      "x": 0,
+      "y": 0.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_29",
+    "logical_path": "atlas/animation/fireworks_29/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_29.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 578,
+      "y": 493,
+      "width": 523,
+      "height": 319
+    },
+    "offset": {
+      "x": 8,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_14",
+    "logical_path": "atlas/dice/dice_14/spriteFrame",
+    "output": "02_骰子/dice_14.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 158,
+      "y": 939,
+      "width": 78,
+      "height": 79
+    },
+    "offset": {
+      "x": -12.5,
+      "y": -3.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_5",
+    "logical_path": "atlas/dice/dice_5/spriteFrame",
+    "output": "02_骰子/dice_5.png",
+    "atlas_uuid": "115dff751",
+    "rect": {
+      "x": 320,
+      "y": 939,
+      "width": 70,
+      "height": 79
+    },
+    "offset": {
+      "x": 19.5,
+      "y": 98.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_33",
+    "logical_path": "atlas/animation/fireworks_33/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_33.png",
+    "atlas_uuid": "12d9c0ceb",
+    "rect": {
+      "x": 315,
+      "y": 526,
+      "width": 472,
+      "height": 299
+    },
+    "offset": {
+      "x": 12.5,
+      "y": -10.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_5",
+    "logical_path": "atlas/animation/fireworks_5/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_5.png",
+    "atlas_uuid": "12d9c0ceb",
+    "rect": {
+      "x": 525,
+      "y": 3,
+      "width": 517,
+      "height": 295
+    },
+    "offset": {
+      "x": -14,
+      "y": -12.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_8",
+    "logical_path": "atlas/animation/fireworks_8/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_8.png",
+    "atlas_uuid": "12d9c0ceb",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 516,
+      "height": 306
+    },
+    "offset": {
+      "x": -8.5,
+      "y": -7
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_30",
+    "logical_path": "atlas/animation/fireworks_30/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_30.png",
+    "atlas_uuid": "12d9c0ceb",
+    "rect": {
+      "x": 3,
+      "y": 315,
+      "width": 502,
+      "height": 306
+    },
+    "offset": {
+      "x": 16.5,
+      "y": -7
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_energy",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_energy.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 265,
+      "y": 864,
+      "width": 84,
+      "height": 122
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_super_vip",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_super_vip.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 393,
+      "y": 864,
+      "width": 128,
+      "height": 82
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "tip_arrow",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/tip_arrow.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 1006,
+      "y": 155,
+      "width": 14,
+      "height": 22
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 14,
+      "height": 22
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon-loading",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon-loading.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 940,
+      "y": 957,
+      "width": 60,
+      "height": 59
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 72,
+      "height": 72
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_diamond",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_diamond.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 872,
+      "y": 155,
+      "width": 128,
+      "height": 128
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_advance",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_advance.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 872,
+      "y": 289,
+      "width": 128,
+      "height": 128
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_avatar",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_avatar.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 872,
+      "y": 423,
+      "width": 128,
+      "height": 128
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_time",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_time.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 783,
+      "y": 864,
+      "width": 83,
+      "height": 107
+    },
+    "offset": {
+      "x": 2.5,
+      "y": -3.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_reply",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_reply.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 265,
+      "y": 957,
+      "width": 64,
+      "height": 46
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 64,
+      "height": 64
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_relation",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_relation.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 872,
+      "y": 825,
+      "width": 128,
+      "height": 126
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "tag50_background",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/tag50_background.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 339,
+      "y": 957,
+      "width": 63,
+      "height": 68
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 63,
+      "height": 68
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "btn_search",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/btn_search.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 872,
+      "y": 557,
+      "width": 128,
+      "height": 128
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "tag_background",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/tag_background.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 413,
+      "y": 957,
+      "width": 63,
+      "height": 68
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 63,
+      "height": 68
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "digital",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/digital.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 863,
+      "height": 855
+    },
+    "offset": {
+      "x": 0,
+      "y": 3.5
+    },
+    "original_size": {
+      "width": 875,
+      "height": 874
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "radius50_border",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/radius50_border.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 561,
+      "y": 957,
+      "width": 63,
+      "height": 68
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 63,
+      "height": 68
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "btn_back",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/btn_back.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 783,
+      "y": 977,
+      "width": 40,
+      "height": 26
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 40,
+      "height": 26
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "split_line",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/split_line.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 1006,
+      "y": 183,
+      "width": 397,
+      "height": 8
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 1.5
+    },
+    "original_size": {
+      "width": 400,
+      "height": 19
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_coin",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_coin.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 872,
+      "y": 691,
+      "width": 128,
+      "height": 128
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon-more",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon-more.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 317,
+      "y": 957,
+      "width": 64,
+      "height": 16
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 64,
+      "height": 64
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "navigation_back",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/navigation_back.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 3,
+      "y": 864,
+      "width": 152,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "radius100_background",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/radius100_background.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 635,
+      "y": 957,
+      "width": 63,
+      "height": 68
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 63,
+      "height": 68
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "radius50_half",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/radius50_half.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 709,
+      "y": 957,
+      "width": 63,
+      "height": 68
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 63,
+      "height": 68
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_vip",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_vip.png",
+    "atlas_uuid": "16423c6b3",
+    "rect": {
+      "x": 527,
+      "y": 864,
+      "width": 128,
+      "height": 82
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "幕后黑手",
+    "logical_path": "atlas/role/幕后黑手/spriteFrame",
+    "output": "01_角色立绘/幕后黑手.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 829,
+      "y": 578,
+      "width": 190,
+      "height": 245
+    },
+    "offset": {
+      "x": 1,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_9",
+    "logical_path": "atlas/animation/fireworks_9/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_9.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 577,
+      "y": 3,
+      "width": 569,
+      "height": 317
+    },
+    "offset": {
+      "x": 0,
+      "y": -1.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_16",
+    "logical_path": "atlas/dice/dice_16/spriteFrame",
+    "output": "02_骰子/dice_16.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 254,
+      "y": 902,
+      "width": 66,
+      "height": 78
+    },
+    "offset": {
+      "x": -17.5,
+      "y": -50
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_19",
+    "logical_path": "atlas/animation/fireworks_19/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_19.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 3,
+      "y": 327,
+      "width": 569,
+      "height": 317
+    },
+    "offset": {
+      "x": 0,
+      "y": -1.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "seat_1",
+    "logical_path": "atlas/seat/seat_1/spriteFrame",
+    "output": "04_地图与界面/座位标记/seat_1.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 792,
+      "y": 829,
+      "width": 128,
+      "height": 87
+    },
+    "offset": {
+      "x": 0,
+      "y": 0.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_vs",
+    "logical_path": "atlas/icon_vs/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/icon_vs.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 577,
+      "y": 578,
+      "width": 246,
+      "height": 204
+    },
+    "offset": {
+      "x": 0,
+      "y": -2
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "seat_6",
+    "logical_path": "atlas/seat/seat_6/spriteFrame",
+    "output": "04_地图与界面/座位标记/seat_6.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 885,
+      "y": 829,
+      "width": 128,
+      "height": 86
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "大长腿",
+    "logical_path": "atlas/role/大长腿/spriteFrame",
+    "output": "01_角色立绘/大长腿.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 3,
+      "y": 902,
+      "width": 95,
+      "height": 245
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_4_2",
+    "logical_path": "atlas/dice/dice_result_4_2/spriteFrame",
+    "output": "02_骰子/dice_result_4_2.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 792,
+      "y": 963,
+      "width": 58,
+      "height": 73
+    },
+    "offset": {
+      "x": -40.5,
+      "y": -99.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "btn_confirm",
+    "logical_path": "atlas/btn_confirm/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/btn_confirm.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 900,
+      "y": 3,
+      "width": 256,
+      "height": 100
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 100
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_38",
+    "logical_path": "atlas/animation/fireworks_38/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_38.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 326,
+      "y": 327,
+      "width": 459,
+      "height": 245
+    },
+    "offset": {
+      "x": 7,
+      "y": -37.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_3_0",
+    "logical_path": "atlas/dice/dice_result_3_0/spriteFrame",
+    "output": "02_骰子/dice_result_3_0.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 871,
+      "y": 963,
+      "width": 58,
+      "height": 73
+    },
+    "offset": {
+      "x": -27.5,
+      "y": -90.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_25",
+    "logical_path": "atlas/animation/fireworks_25/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_25.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 568,
+      "height": 318
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_45",
+    "logical_path": "atlas/animation/fireworks_45/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_45.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 900,
+      "y": 265,
+      "width": 307,
+      "height": 77
+    },
+    "offset": {
+      "x": 74,
+      "y": -121.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_0",
+    "logical_path": "atlas/dice/dice_0/spriteFrame",
+    "output": "02_骰子/dice_0.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 950,
+      "y": 963,
+      "width": 57,
+      "height": 70
+    },
+    "offset": {
+      "x": 34,
+      "y": 58
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_39",
+    "logical_path": "atlas/animation/fireworks_39/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_39.png",
+    "atlas_uuid": "13c591dbd",
+    "rect": {
+      "x": 326,
+      "y": 792,
+      "width": 460,
+      "height": 220
+    },
+    "offset": {
+      "x": 7.5,
+      "y": -50
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "map_trip",
+    "logical_path": "atlas/map_trip/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/map_trip.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 904,
+      "y": 636,
+      "width": 127,
+      "height": 102
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 2
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_6",
+    "logical_path": "atlas/dice/dice_6/spriteFrame",
+    "output": "02_骰子/dice_6.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 712,
+      "y": 680,
+      "width": 83,
+      "height": 82
+    },
+    "offset": {
+      "x": 14,
+      "y": 97
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_16",
+    "logical_path": "atlas/animation/fireworks_16/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_16.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 578,
+      "y": 107,
+      "width": 567,
+      "height": 320
+    },
+    "offset": {
+      "x": 1,
+      "y": 0
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_2_2",
+    "logical_path": "atlas/dice/dice_result_2_2/spriteFrame",
+    "output": "02_骰子/dice_result_2_2.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 960,
+      "y": 74,
+      "width": 59,
+      "height": 73
+    },
+    "offset": {
+      "x": -40,
+      "y": -99.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "rank_1",
+    "logical_path": "atlas/rank_1/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/rank_1.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 904,
+      "y": 373,
+      "width": 124,
+      "height": 104
+    },
+    "offset": {
+      "x": 0,
+      "y": -1
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_4_1",
+    "logical_path": "atlas/dice/dice_result_4_1/spriteFrame",
+    "output": "02_骰子/dice_result_4_1.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 956,
+      "y": 215,
+      "width": 59,
+      "height": 73
+    },
+    "offset": {
+      "x": -35,
+      "y": -95.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_14",
+    "logical_path": "atlas/animation/fireworks_14/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_14.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 569,
+      "height": 320
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_1",
+    "logical_path": "atlas/animation/fireworks_1/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_1.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 904,
+      "y": 107,
+      "width": 184,
+      "height": 46
+    },
+    "offset": {
+      "x": 62.5,
+      "y": -137
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_6_1",
+    "logical_path": "atlas/dice/dice_result_6_1/spriteFrame",
+    "output": "02_骰子/dice_result_6_1.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 956,
+      "y": 294,
+      "width": 59,
+      "height": 73
+    },
+    "offset": {
+      "x": -35,
+      "y": -95.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_18",
+    "logical_path": "atlas/animation/fireworks_18/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_18.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 3,
+      "y": 329,
+      "width": 569,
+      "height": 319
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "seat_3",
+    "logical_path": "atlas/seat/seat_3/spriteFrame",
+    "output": "04_地图与界面/座位标记/seat_3.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 578,
+      "y": 680,
+      "width": 128,
+      "height": 83
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_15",
+    "logical_path": "atlas/dice/dice_15/spriteFrame",
+    "output": "02_骰子/dice_15.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 956,
+      "y": 153,
+      "width": 56,
+      "height": 62
+    },
+    "offset": {
+      "x": -15.5,
+      "y": -27
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_2",
+    "logical_path": "atlas/animation/fireworks_2/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_2.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 578,
+      "y": 3,
+      "width": 376,
+      "height": 98
+    },
+    "offset": {
+      "x": 31.5,
+      "y": -111
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_4",
+    "logical_path": "atlas/dice/dice_4/spriteFrame",
+    "output": "02_骰子/dice_4.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 800,
+      "y": 680,
+      "width": 73,
+      "height": 82
+    },
+    "offset": {
+      "x": 23,
+      "y": 97
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "模仿猫",
+    "logical_path": "atlas/role/模仿猫/spriteFrame",
+    "output": "01_角色立绘/模仿猫.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 578,
+      "y": 769,
+      "width": 252,
+      "height": 253
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_round",
+    "logical_path": "atlas/icon_round/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/icon_round.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 904,
+      "y": 503,
+      "width": 103,
+      "height": 127
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "background_skill",
+    "logical_path": "atlas/background_skill/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/background_skill.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 837,
+      "y": 769,
+      "width": 252,
+      "height": 159
+    },
+    "offset": {
+      "x": 1,
+      "y": -4.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_17",
+    "logical_path": "atlas/animation/fireworks_17/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_17.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 3,
+      "y": 654,
+      "width": 569,
+      "height": 319
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_9",
+    "logical_path": "atlas/dice/dice_9/spriteFrame",
+    "output": "02_骰子/dice_9.png",
+    "atlas_uuid": "13c827a84",
+    "rect": {
+      "x": 960,
+      "y": 3,
+      "width": 60,
+      "height": 65
+    },
+    "offset": {
+      "x": 2.5,
+      "y": 79.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_35",
+    "logical_path": "atlas/animation/fireworks_35/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_35.png",
+    "atlas_uuid": "1575eb267",
+    "rect": {
+      "x": 556,
+      "y": 608,
+      "width": 465,
+      "height": 315
+    },
+    "offset": {
+      "x": 11,
+      "y": -2.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_12",
+    "logical_path": "atlas/animation/fireworks_12/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_12.png",
+    "atlas_uuid": "1575eb267",
+    "rect": {
+      "x": 574,
+      "y": 3,
+      "width": 566,
+      "height": 303
+    },
+    "offset": {
+      "x": -1.5,
+      "y": -8.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_6",
+    "logical_path": "atlas/animation/fireworks_6/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_6.png",
+    "atlas_uuid": "1575eb267",
+    "rect": {
+      "x": 3,
+      "y": 608,
+      "width": 547,
+      "height": 293
+    },
+    "offset": {
+      "x": 1,
+      "y": -13.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_10",
+    "logical_path": "atlas/animation/fireworks_10/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_10.png",
+    "atlas_uuid": "1575eb267",
+    "rect": {
+      "x": 3,
+      "y": 317,
+      "width": 563,
+      "height": 285
+    },
+    "offset": {
+      "x": 3,
+      "y": -17.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_28",
+    "logical_path": "atlas/animation/fireworks_28/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_28.png",
+    "atlas_uuid": "1575eb267",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 565,
+      "height": 308
+    },
+    "offset": {
+      "x": 0,
+      "y": -6
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_27",
+    "logical_path": "atlas/animation/fireworks_27/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_27.png",
+    "atlas_uuid": "1609cc00d",
+    "rect": {
+      "x": 577,
+      "y": 3,
+      "width": 563,
+      "height": 319
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_23",
+    "logical_path": "atlas/animation/fireworks_23/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_23.png",
+    "atlas_uuid": "1609cc00d",
+    "rect": {
+      "x": 3,
+      "y": 313,
+      "width": 566,
+      "height": 307
+    },
+    "offset": {
+      "x": 1.5,
+      "y": -6.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "brick_2",
+    "logical_path": "atlas/brick/brick_2/spriteFrame",
+    "output": "04_地图与界面/赛道格子/brick_2.png",
+    "atlas_uuid": "1609cc00d",
+    "rect": {
+      "x": 572,
+      "y": 626,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_21",
+    "logical_path": "atlas/animation/fireworks_21/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_21.png",
+    "atlas_uuid": "1609cc00d",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 568,
+      "height": 304
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -8
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_13",
+    "logical_path": "atlas/animation/fireworks_13/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_13.png",
+    "atlas_uuid": "1609cc00d",
+    "rect": {
+      "x": 3,
+      "y": 626,
+      "width": 563,
+      "height": 319
+    },
+    "offset": {
+      "x": 3,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_26",
+    "logical_path": "atlas/animation/fireworks_26/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_26.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 576,
+      "y": 3,
+      "width": 566,
+      "height": 320
+    },
+    "offset": {
+      "x": -0.5,
+      "y": 0
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_5_0",
+    "logical_path": "atlas/dice/dice_result_5_0/spriteFrame",
+    "output": "02_骰子/dice_result_5_0.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 682,
+      "y": 821,
+      "width": 58,
+      "height": 73
+    },
+    "offset": {
+      "x": -27.5,
+      "y": -90.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "派对高手",
+    "logical_path": "atlas/role/派对高手/spriteFrame",
+    "output": "01_角色立绘/派对高手.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 886,
+      "y": 722,
+      "width": 132,
+      "height": 246
+    },
+    "offset": {
+      "x": 1,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "btn_cancel",
+    "logical_path": "atlas/btn_cancel/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/btn_cancel.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 902,
+      "y": 460,
+      "width": 256,
+      "height": 100
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 100
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_24",
+    "logical_path": "atlas/animation/fireworks_24/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_24.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 3,
+      "y": 722,
+      "width": 569,
+      "height": 294
+    },
+    "offset": {
+      "x": 0,
+      "y": -13
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "飞艇",
+    "logical_path": "atlas/role/飞艇/spriteFrame",
+    "output": "01_角色立绘/飞艇.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 571,
+      "y": 575,
+      "width": 246,
+      "height": 139
+    },
+    "offset": {
+      "x": 1,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_2_0",
+    "logical_path": "atlas/dice/dice_result_2_0/spriteFrame",
+    "output": "02_骰子/dice_result_2_0.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 240,
+      "y": 655,
+      "width": 58,
+      "height": 73
+    },
+    "offset": {
+      "x": -27.5,
+      "y": -90.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_1_0",
+    "logical_path": "atlas/dice/dice_result_1_0/spriteFrame",
+    "output": "02_骰子/dice_result_1_0.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 319,
+      "y": 655,
+      "width": 58,
+      "height": 73
+    },
+    "offset": {
+      "x": -27.5,
+      "y": -90.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "mask_trip",
+    "logical_path": "atlas/mask_trip/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/mask_trip.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 682,
+      "y": 720,
+      "width": 128,
+      "height": 95
+    },
+    "offset": {
+      "x": 0,
+      "y": 3.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "死脑筋",
+    "logical_path": "atlas/role/死脑筋/spriteFrame",
+    "output": "01_角色立绘/死脑筋.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 578,
+      "y": 885,
+      "width": 123,
+      "height": 248
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_22",
+    "logical_path": "atlas/animation/fireworks_22/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_22.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 567,
+      "height": 320
+    },
+    "offset": {
+      "x": 1,
+      "y": 0
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_6_2",
+    "logical_path": "atlas/dice/dice_result_6_2/spriteFrame",
+    "output": "02_骰子/dice_result_6_2.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 398,
+      "y": 655,
+      "width": 58,
+      "height": 73
+    },
+    "offset": {
+      "x": -40.5,
+      "y": -99.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_3_2",
+    "logical_path": "atlas/dice/dice_result_3_2/spriteFrame",
+    "output": "02_骰子/dice_result_3_2.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 477,
+      "y": 655,
+      "width": 58,
+      "height": 73
+    },
+    "offset": {
+      "x": -40.5,
+      "y": -99.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_3_1",
+    "logical_path": "atlas/dice/dice_result_3_1/spriteFrame",
+    "output": "02_骰子/dice_result_3_1.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 3,
+      "y": 655,
+      "width": 59,
+      "height": 73
+    },
+    "offset": {
+      "x": -35,
+      "y": -96.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_44",
+    "logical_path": "atlas/animation/fireworks_44/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_44.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 902,
+      "y": 3,
+      "width": 451,
+      "height": 89
+    },
+    "offset": {
+      "x": 3,
+      "y": -103.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_1_2",
+    "logical_path": "atlas/dice/dice_result_1_2/spriteFrame",
+    "output": "02_骰子/dice_result_1_2.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 82,
+      "y": 655,
+      "width": 59,
+      "height": 73
+    },
+    "offset": {
+      "x": -40,
+      "y": -99.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_5_2",
+    "logical_path": "atlas/dice/dice_result_5_2/spriteFrame",
+    "output": "02_骰子/dice_result_5_2.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 161,
+      "y": 655,
+      "width": 59,
+      "height": 73
+    },
+    "offset": {
+      "x": -40,
+      "y": -99.5
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_46",
+    "logical_path": "atlas/animation/fireworks_46/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_46.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 823,
+      "y": 575,
+      "width": 304,
+      "height": 57
+    },
+    "offset": {
+      "x": 73.5,
+      "y": -131.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "map_final",
+    "logical_path": "atlas/map_final/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/map_final.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 578,
+      "y": 720,
+      "width": 98,
+      "height": 127
+    },
+    "offset": {
+      "x": 0,
+      "y": 0.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_15",
+    "logical_path": "atlas/animation/fireworks_15/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_15.png",
+    "atlas_uuid": "182aef1c4",
+    "rect": {
+      "x": 3,
+      "y": 329,
+      "width": 562,
+      "height": 320
+    },
+    "offset": {
+      "x": 3.5,
+      "y": 0
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_31",
+    "logical_path": "atlas/animation/fireworks_31/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_31.png",
+    "atlas_uuid": "18b0d08ea",
+    "rect": {
+      "x": 473,
+      "y": 547,
+      "width": 485,
+      "height": 289
+    },
+    "offset": {
+      "x": 9,
+      "y": -15.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_34",
+    "logical_path": "atlas/animation/fireworks_34/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_34.png",
+    "atlas_uuid": "18b0d08ea",
+    "rect": {
+      "x": 473,
+      "y": 265,
+      "width": 467,
+      "height": 276
+    },
+    "offset": {
+      "x": 10,
+      "y": -22
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_37",
+    "logical_path": "atlas/animation/fireworks_37/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_37.png",
+    "atlas_uuid": "18b0d08ea",
+    "rect": {
+      "x": 3,
+      "y": 262,
+      "width": 464,
+      "height": 269
+    },
+    "offset": {
+      "x": 9.5,
+      "y": -25.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_4",
+    "logical_path": "atlas/animation/fireworks_4/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_4.png",
+    "atlas_uuid": "18b0d08ea",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 473,
+      "height": 253
+    },
+    "offset": {
+      "x": -10,
+      "y": -33.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_36",
+    "logical_path": "atlas/animation/fireworks_36/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_36.png",
+    "atlas_uuid": "18b0d08ea",
+    "rect": {
+      "x": 3,
+      "y": 537,
+      "width": 464,
+      "height": 292
+    },
+    "offset": {
+      "x": 11.5,
+      "y": -14
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "brick_4",
+    "logical_path": "atlas/brick/brick_4/spriteFrame",
+    "output": "04_地图与界面/赛道格子/brick_4.png",
+    "atlas_uuid": "18b0d08ea",
+    "rect": {
+      "x": 482,
+      "y": 3,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "brick_black",
+    "logical_path": "atlas/brick/brick_black/spriteFrame",
+    "output": "04_地图与界面/赛道格子/brick_black.png",
+    "atlas_uuid": "18b0d08ea",
+    "rect": {
+      "x": 744,
+      "y": 3,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "watch_adv",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/watch_adv.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 789,
+      "y": 264,
+      "width": 228,
+      "height": 250
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "tip",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/tip.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 402,
+      "y": 893,
+      "width": 229,
+      "height": 70
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 229,
+      "height": 70
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "circle_outline",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/circle_outline.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 910,
+      "y": 787,
+      "width": 108,
+      "height": 108
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "navigation_close",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/navigation_close.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 3,
+      "y": 369,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "innerDialog",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/innerDialog.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 3,
+      "y": 631,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_detail",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_detail.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 375,
+      "y": 325,
+      "width": 34,
+      "height": 60
+    },
+    "offset": {
+      "x": -1,
+      "y": 0
+    },
+    "original_size": {
+      "width": 64,
+      "height": 64
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "long_arrow",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/long_arrow.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 402,
+      "y": 969,
+      "width": 300,
+      "height": 43
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 300,
+      "height": 43
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "avatar_robot",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/avatar_robot.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 265,
+      "y": 369,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon-star-full",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon-star-full.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 832,
+      "y": 3,
+      "width": 128,
+      "height": 124
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_no",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_no.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 375,
+      "y": 265,
+      "width": 54,
+      "height": 54
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 64,
+      "height": 64
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon-star",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon-star.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 832,
+      "y": 133,
+      "width": 128,
+      "height": 122
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "gradient",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/gradient.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 708,
+      "y": 787,
+      "width": 200,
+      "height": 196
+    },
+    "offset": {
+      "x": 0,
+      "y": 2
+    },
+    "original_size": {
+      "width": 200,
+      "height": 200
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "button",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/button.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 3,
+      "y": 893,
+      "width": 393,
+      "height": 120
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 393,
+      "height": 120
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "tip_fail",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/tip_fail.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 527,
+      "y": 527,
+      "width": 256,
+      "height": 161
+    },
+    "offset": {
+      "x": 0,
+      "y": 0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dialog",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/dialog.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 265,
+      "y": 631,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon-add-img",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon-add-img.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 300,
+      "height": 360
+    },
+    "offset": {
+      "x": -1,
+      "y": 0
+    },
+    "original_size": {
+      "width": 302,
+      "height": 360
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "pure_logo",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/pure_logo.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 708,
+      "y": 527,
+      "width": 256,
+      "height": 254
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_watch",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/icon_watch.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 309,
+      "y": 265,
+      "width": 88,
+      "height": 60
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 92,
+      "height": 64
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "poker_back",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/poker_back.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 309,
+      "y": 3,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "mask-noise",
+    "logical_path": "?",
+    "output": "04_地图与界面/共用界面素材/mask-noise.png",
+    "atlas_uuid": "1f13af603",
+    "rect": {
+      "x": 527,
+      "y": 265,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "决斗者",
+    "logical_path": "atlas/role/决斗者/spriteFrame",
+    "output": "01_角色立绘/决斗者.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 753,
+      "y": 301,
+      "width": 159,
+      "height": 245
+    },
+    "offset": {
+      "x": -0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "火箭专家",
+    "logical_path": "atlas/role/火箭专家/spriteFrame",
+    "output": "01_角色立绘/火箭专家.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 3,
+      "y": 375,
+      "width": 162,
+      "height": 242
+    },
+    "offset": {
+      "x": 1,
+      "y": 1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "飞兔",
+    "logical_path": "atlas/role/飞兔/spriteFrame",
+    "output": "01_角色立绘/飞兔.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 251,
+      "y": 287,
+      "width": 152,
+      "height": 245
+    },
+    "offset": {
+      "x": 1,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "骰子商人",
+    "logical_path": "atlas/role/骰子商人/spriteFrame",
+    "output": "01_角色立绘/骰子商人.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 773,
+      "y": 3,
+      "width": 137,
+      "height": 247
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "大嘴巴",
+    "logical_path": "atlas/role/大嘴巴/spriteFrame",
+    "output": "01_角色立绘/大嘴巴.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 717,
+      "y": 466,
+      "width": 161,
+      "height": 246
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "蛋蛋",
+    "logical_path": "atlas/role/蛋蛋/spriteFrame",
+    "output": "01_角色立绘/蛋蛋.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 246,
+      "y": 776,
+      "width": 167,
+      "height": 244
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_2_1",
+    "logical_path": "atlas/dice/dice_result_2_1/spriteFrame",
+    "output": "02_骰子/dice_result_2_1.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 58,
+      "height": 72
+    },
+    "offset": {
+      "x": -34.5,
+      "y": -96
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_41",
+    "logical_path": "atlas/animation/fireworks_41/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_41.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 246,
+      "y": 609,
+      "width": 462,
+      "height": 161
+    },
+    "offset": {
+      "x": 7.5,
+      "y": -69.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "船长",
+    "logical_path": "atlas/role/船长/spriteFrame",
+    "output": "01_角色立绘/船长.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 755,
+      "y": 146,
+      "width": 149,
+      "height": 242
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_4_0",
+    "logical_path": "atlas/dice/dice_result_4_0/spriteFrame",
+    "output": "02_骰子/dice_result_4_0.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 81,
+      "y": 3,
+      "width": 58,
+      "height": 72
+    },
+    "offset": {
+      "x": -27.5,
+      "y": -90
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "芭芭雅嘎",
+    "logical_path": "atlas/role/芭芭雅嘎/spriteFrame",
+    "output": "01_角色立绘/芭芭雅嘎.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 3,
+      "y": 67,
+      "width": 144,
+      "height": 242
+    },
+    "offset": {
+      "x": 1,
+      "y": 1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "双胞胎",
+    "logical_path": "atlas/role/双胞胎/spriteFrame",
+    "output": "01_角色立绘/双胞胎.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 496,
+      "y": 801,
+      "width": 170,
+      "height": 249
+    },
+    "offset": {
+      "x": 1,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_42",
+    "logical_path": "atlas/animation/fireworks_42/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_42.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 251,
+      "y": 452,
+      "width": 460,
+      "height": 151
+    },
+    "offset": {
+      "x": 6.5,
+      "y": -84.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_6_0",
+    "logical_path": "atlas/dice/dice_result_6_0/spriteFrame",
+    "output": "02_骰子/dice_result_6_0.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 159,
+      "y": 3,
+      "width": 58,
+      "height": 72
+    },
+    "offset": {
+      "x": -27.5,
+      "y": -90
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_result_5_1",
+    "logical_path": "atlas/dice/dice_result_5_1/spriteFrame",
+    "output": "02_骰子/dice_result_5_1.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 237,
+      "y": 3,
+      "width": 58,
+      "height": 72
+    },
+    "offset": {
+      "x": -34.5,
+      "y": -96
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_43",
+    "logical_path": "atlas/animation/fireworks_43/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_43.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 315,
+      "y": 3,
+      "width": 452,
+      "height": 127
+    },
+    "offset": {
+      "x": 2.5,
+      "y": -96.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "蠕虫",
+    "logical_path": "atlas/role/蠕虫/spriteFrame",
+    "output": "01_角色立绘/蠕虫.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 714,
+      "y": 633,
+      "width": 162,
+      "height": 246
+    },
+    "offset": {
+      "x": 0,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "电灯泡",
+    "logical_path": "atlas/role/电灯泡/spriteFrame",
+    "output": "01_角色立绘/电灯泡.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 504,
+      "y": 136,
+      "width": 147,
+      "height": 245
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "巨婴",
+    "logical_path": "atlas/role/巨婴/spriteFrame",
+    "output": "01_角色立绘/巨婴.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 3,
+      "y": 217,
+      "width": 152,
+      "height": 242
+    },
+    "offset": {
+      "x": 1,
+      "y": 1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "乐子人",
+    "logical_path": "atlas/role/乐子人/spriteFrame",
+    "output": "01_角色立绘/乐子人.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 751,
+      "y": 801,
+      "width": 175,
+      "height": 241
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "小可怜",
+    "logical_path": "atlas/role/小可怜/spriteFrame",
+    "output": "01_角色立绘/小可怜.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 3,
+      "y": 712,
+      "width": 237,
+      "height": 194
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "吸盘鱼",
+    "logical_path": "atlas/role/吸盘鱼/spriteFrame",
+    "output": "01_角色立绘/吸盘鱼.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 502,
+      "y": 289,
+      "width": 245,
+      "height": 157
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "狗腿子",
+    "logical_path": "atlas/role/狗腿子/spriteFrame",
+    "output": "01_角色立绘/狗腿子.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 3,
+      "y": 543,
+      "width": 163,
+      "height": 237
+    },
+    "offset": {
+      "x": -1.5,
+      "y": 1.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "香蕉人",
+    "logical_path": "atlas/role/香蕉人/spriteFrame",
+    "output": "01_角色立绘/香蕉人.png",
+    "atlas_uuid": "1afad41e8",
+    "rect": {
+      "x": 251,
+      "y": 136,
+      "width": 145,
+      "height": 247
+    },
+    "offset": {
+      "x": -0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "brick_white",
+    "logical_path": "atlas/brick/brick_white/spriteFrame",
+    "output": "04_地图与界面/赛道格子/brick_white.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 506,
+      "y": 256,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "天才",
+    "logical_path": "atlas/role/天才/spriteFrame",
+    "output": "01_角色立绘/天才.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 177,
+      "height": 240
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "炼金术士",
+    "logical_path": "atlas/role/炼金术士/spriteFrame",
+    "output": "01_角色立绘/炼金术士.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 3,
+      "y": 254,
+      "width": 189,
+      "height": 246
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "教练",
+    "logical_path": "atlas/role/教练/spriteFrame",
+    "output": "01_角色立绘/教练.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 369,
+      "y": 3,
+      "width": 193,
+      "height": 247
+    },
+    "offset": {
+      "x": -17.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "拉拉队",
+    "logical_path": "atlas/role/拉拉队/spriteFrame",
+    "output": "01_角色立绘/拉拉队.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 186,
+      "y": 3,
+      "width": 177,
+      "height": 245
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 1.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "brick_3",
+    "logical_path": "atlas/brick/brick_3/spriteFrame",
+    "output": "04_地图与界面/赛道格子/brick_3.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 3,
+      "y": 696,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "brick_5",
+    "logical_path": "atlas/brick/brick_5/spriteFrame",
+    "output": "04_地图与界面/赛道格子/brick_5.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 503,
+      "y": 518,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "跳跳蛙",
+    "logical_path": "atlas/role/跳跳蛙/spriteFrame",
+    "output": "01_角色立绘/跳跳蛙.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 568,
+      "y": 3,
+      "width": 245,
+      "height": 233
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_3",
+    "logical_path": "atlas/animation/fireworks_3/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_3.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 265,
+      "y": 780,
+      "width": 479,
+      "height": 206
+    },
+    "offset": {
+      "x": 22,
+      "y": -57
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "brick_1",
+    "logical_path": "atlas/brick/brick_1/spriteFrame",
+    "output": "04_地图与界面/赛道格子/brick_1.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 765,
+      "y": 518,
+      "width": 256,
+      "height": 256
+    },
+    "offset": {
+      "x": 0,
+      "y": 0
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "魔术师",
+    "logical_path": "atlas/role/魔术师/spriteFrame",
+    "output": "01_角色立绘/魔术师.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 255,
+      "y": 256,
+      "width": 195,
+      "height": 245
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "催眠大师",
+    "logical_path": "atlas/role/催眠大师/spriteFrame",
+    "output": "01_角色立绘/催眠大师.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 250,
+      "y": 457,
+      "width": 233,
+      "height": 247
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "黏糊糊",
+    "logical_path": "atlas/role/黏糊糊/spriteFrame",
+    "output": "01_角色立绘/黏糊糊.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 3,
+      "y": 457,
+      "width": 231,
+      "height": 241
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_40",
+    "logical_path": "atlas/animation/fireworks_40/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_40.png",
+    "atlas_uuid": "1bef0dcc6",
+    "rect": {
+      "x": 807,
+      "y": 3,
+      "width": 462,
+      "height": 197
+    },
+    "offset": {
+      "x": 7.5,
+      "y": -61.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "rank_2",
+    "logical_path": "atlas/rank_2/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/rank_2.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 552,
+      "y": 900,
+      "width": 126,
+      "height": 110
+    },
+    "offset": {
+      "x": 0,
+      "y": -1
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "icon_score",
+    "logical_path": "atlas/icon_score/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/icon_score.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 3,
+      "y": 900,
+      "width": 121,
+      "height": 122
+    },
+    "offset": {
+      "x": 0.5,
+      "y": 0
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "myFont",
+    "logical_path": "atlas/myFont/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/myFont.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 3,
+      "y": 3,
+      "width": 793,
+      "height": 891
+    },
+    "offset": {
+      "x": -1.5,
+      "y": 10
+    },
+    "original_size": {
+      "width": 800,
+      "height": 915
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "dice_10",
+    "logical_path": "atlas/dice/dice_10/spriteFrame",
+    "output": "02_骰子/dice_10.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 684,
+      "y": 900,
+      "width": 81,
+      "height": 84
+    },
+    "offset": {
+      "x": -1,
+      "y": 70
+    },
+    "original_size": {
+      "width": 139,
+      "height": 276
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_47",
+    "logical_path": "atlas/animation/fireworks_47/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_47.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 131,
+      "y": 900,
+      "width": 121,
+      "height": 30
+    },
+    "offset": {
+      "x": -17,
+      "y": -139
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "人字拖",
+    "logical_path": "atlas/role/人字拖/spriteFrame",
+    "output": "01_角色立绘/人字拖.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 167,
+      "y": 900,
+      "width": 115,
+      "height": 245
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_50",
+    "logical_path": "atlas/animation/fireworks_50/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_50.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 552,
+      "y": 1016,
+      "width": 1,
+      "height": 1
+    },
+    "offset": {
+      "x": 284,
+      "y": -159.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "半人马",
+    "logical_path": "atlas/role/半人马/spriteFrame",
+    "output": "01_角色立绘/半人马.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 802,
+      "y": 251,
+      "width": 214,
+      "height": 245
+    },
+    "offset": {
+      "x": 1,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_48",
+    "logical_path": "atlas/animation/fireworks_48/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_48.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 559,
+      "y": 1016,
+      "width": 1,
+      "height": 1
+    },
+    "offset": {
+      "x": 284,
+      "y": -159.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "恋爱脑",
+    "logical_path": "atlas/role/恋爱脑/spriteFrame",
+    "output": "01_角色立绘/恋爱脑.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 802,
+      "y": 502,
+      "width": 213,
+      "height": 240
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -1
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_0",
+    "logical_path": "atlas/animation/fireworks_0/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_0.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 566,
+      "y": 1016,
+      "width": 1,
+      "height": 1
+    },
+    "offset": {
+      "x": 284,
+      "y": -159.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "蹭蹭狗",
+    "logical_path": "atlas/role/蹭蹭狗/spriteFrame",
+    "output": "01_角色立绘/蹭蹭狗.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 802,
+      "y": 748,
+      "width": 207,
+      "height": 251
+    },
+    "offset": {
+      "x": 0.5,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "map_score",
+    "logical_path": "atlas/map_score/spriteFrame",
+    "output": "04_地图与界面/其他界面素材/map_score.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 418,
+      "y": 900,
+      "width": 128,
+      "height": 115
+    },
+    "offset": {
+      "x": 0,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 128,
+      "height": 128
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "fireworks_49",
+    "logical_path": "atlas/animation/fireworks_49/spriteFrame",
+    "output": "03_烟花动画帧/fireworks_49.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 573,
+      "y": 1016,
+      "width": 1,
+      "height": 1
+    },
+    "offset": {
+      "x": 284,
+      "y": -159.5
+    },
+    "original_size": {
+      "width": 569,
+      "height": 320
+    },
+    "rotated": false,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  {
+    "name": "西西弗斯",
+    "logical_path": "atlas/role/西西弗斯/spriteFrame",
+    "output": "01_角色立绘/西西弗斯.png",
+    "atlas_uuid": "1e3994f5a",
+    "rect": {
+      "x": 802,
+      "y": 3,
+      "width": 242,
+      "height": 215
+    },
+    "offset": {
+      "x": 1,
+      "y": -0.5
+    },
+    "original_size": {
+      "width": 256,
+      "height": 256
+    },
+    "rotated": true,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  }
+]

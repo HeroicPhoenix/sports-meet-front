@@ -1,0 +1,260 @@
+{
+  "版本": "4.26.2",
+  "引擎": "Cocos Creator 3.8.7",
+  "玩家人数": {
+    "最少": 2,
+    "最多": 6
+  },
+  "总轮数": 4,
+  "赛道": {
+    "温和赛道轮次": [
+      1,
+      3
+    ],
+    "狂野赛道轮次": [
+      2,
+      4
+    ]
+  },
+  "每轮得分": {
+    "1": {
+      "冠军": 3,
+      "亚军": 1
+    },
+    "2": {
+      "冠军": 4,
+      "亚军": 2
+    },
+    "3": {
+      "冠军": 4,
+      "亚军": 2
+    },
+    "4": {
+      "冠军": 5,
+      "亚军": 3
+    }
+  },
+  "地图事件类型": [
+    "score",
+    "move",
+    "trip"
+  ],
+  "座位颜色": [
+    {
+      "seat": 1,
+      "background": "#DA342C",
+      "tint": "#FCF3E3"
+    },
+    {
+      "seat": 2,
+      "background": "#2D82D6",
+      "tint": "#FCF3E3"
+    },
+    {
+      "seat": 3,
+      "background": "#779F3B",
+      "tint": "#FCF3E3"
+    },
+    {
+      "seat": 4,
+      "background": "#EDC230",
+      "tint": "#333333"
+    },
+    {
+      "seat": 5,
+      "background": "#8844B1",
+      "tint": "#FCF3E3"
+    },
+    {
+      "seat": 6,
+      "background": "#363637",
+      "tint": "#FCF3E3"
+    }
+  ],
+  "客户端状态字符串": [
+    "ActionEnd",
+    "ActionSelectStart",
+    "ActionStart",
+    "DiceEnd",
+    "DiceStart",
+    "End",
+    "Idle",
+    "PrepareEnd",
+    "PrepareStart",
+    "SelectEnd",
+    "SelectStart",
+    "SkillEnd",
+    "SkillStart"
+  ],
+  "客户端操作": [
+    "actionDice",
+    "actionExtra",
+    "actionRole",
+    "actionWake",
+    "attendRole",
+    "diceExtra",
+    "diceMove",
+    "diceReroll",
+    "pickRole",
+    "skillDo",
+    "skillSkip"
+  ],
+  "客户端操作参数": {
+    "pickRole": {
+      "focus": "角色名"
+    },
+    "attendRole": {
+      "focus": "角色名数组"
+    },
+    "actionRole": {
+      "focus": "角色名"
+    },
+    "actionWake": {},
+    "actionDice": {},
+    "actionExtra": {
+      "focus": "可选；地图索引或角色名，取决于 extraAction.type"
+    },
+    "diceReroll": {
+      "focus": "重投来源标识"
+    },
+    "diceExtra": {},
+    "diceMove": {},
+    "skillDo": {
+      "focus": "角色名、地图索引或骰子值，取决于 skillInfo.type"
+    },
+    "skillSkip": {}
+  },
+  "技能选择类型": [
+    "pickRole",
+    "pickMap",
+    "pickMapRole",
+    "pickDice"
+  ],
+  "界面与预制体": [
+    "Entry",
+    "Rule",
+    "prefab/DialogDiceConfirm",
+    "prefab/DialogInitRole",
+    "prefab/DialogPickConfirm",
+    "prefab/DialogPickDice",
+    "prefab/DialogPickMap",
+    "prefab/DialogPickRole",
+    "prefab/DialogPlayer",
+    "prefab/DialogRecord",
+    "prefab/LayerMap",
+    "prefab/ViewDescription",
+    "prefab/ViewDice",
+    "prefab/ViewMap",
+    "prefab/ViewPlayer",
+    "prefab/ViewRole"
+  ],
+  "客户端数据模型": {
+    "MARole": [
+      "roleName",
+      "isTrip",
+      "hasAction",
+      "rank",
+      "mapIndex",
+      "belongSeatIndex",
+      "extraExpectWin",
+      "extraPredictValue",
+      "extraCopyPath"
+    ],
+    "MAMap": [
+      "index",
+      "eventType",
+      "eventValue"
+    ],
+    "MAPlayer": [
+      "userID",
+      "userName",
+      "userAvatar",
+      "userDecoration",
+      "isOffline",
+      "seatIndex",
+      "ability",
+      "isAction",
+      "isRound",
+      "roundBeginTimestamp",
+      "roundEndTimestamp",
+      "ownScore",
+      "ownRoles",
+      "allRoles",
+      "visionInfo",
+      "skillInfo"
+    ],
+    "MARoom": [
+      "roomStep",
+      "roomStepTimestamp",
+      "watcherCount",
+      "currentRound",
+      "limitRound",
+      "raceHistory",
+      "maps",
+      "easyRoleOrder",
+      "players",
+      "extraInfo",
+      "animationInfo"
+    ]
+  },
+  "资源统计": {
+    "角色立绘": 36,
+    "骰子图片": 37,
+    "烟花动画帧": 51,
+    "其他SpriteFrame": 73,
+    "音频": 12
+  },
+  "动态台词机制": {
+    "来源": "服务器同步字段 animationInfo[].content",
+    "角色字段": "animationInfo[].roleName",
+    "客户端显示时长秒": 1.2,
+    "结论": "APK 不包含完整固定台词表，需实际对局抓包或录制补齐。"
+  },
+  "地图绘制参数": {
+    "说明": "客户端按蛇形赛道绘制，常规测试模型包含索引 0～30；实际地图事件由服务器同步。",
+    "每列格数": 8,
+    "格子间距": 147,
+    "测试用狂野赛道事件": {
+      "1": {
+        "type": "score",
+        "value": 1
+      },
+      "5": {
+        "type": "trip",
+        "value": 0
+      },
+      "7": {
+        "type": "move",
+        "value": 3
+      },
+      "11": {
+        "type": "move",
+        "value": 1
+      },
+      "13": {
+        "type": "score",
+        "value": 1
+      },
+      "16": {
+        "type": "move",
+        "value": -4
+      },
+      "17": {
+        "type": "trip",
+        "value": 0
+      },
+      "23": {
+        "type": "move",
+        "value": 2
+      },
+      "24": {
+        "type": "move",
+        "value": -2
+      },
+      "26": {
+        "type": "trip",
+        "value": 0
+      }
+    }
+  }
+}

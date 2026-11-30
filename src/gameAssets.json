@@ -1,0 +1,110 @@
+{
+  "ALCHEMIST": {
+    "image": "/game-assets/roles/ALCHEMIST.png"
+  },
+  "BLIMP": {
+    "image": "/game-assets/roles/BLIMP.png"
+  },
+  "COACH": {
+    "image": "/game-assets/roles/COACH.png"
+  },
+  "BABA_YAGA": {
+    "image": "/game-assets/roles/BABA_YAGA.png"
+  },
+  "CENTAUR": {
+    "image": "/game-assets/roles/CENTAUR.png"
+  },
+  "COPYCAT": {
+    "image": "/game-assets/roles/COPYCAT.png"
+  },
+  "BANANA": {
+    "image": "/game-assets/roles/BANANA.png"
+  },
+  "CHEERLEADER": {
+    "image": "/game-assets/roles/CHEERLEADER.png"
+  },
+  "DICEMONGER": {
+    "image": "/game-assets/roles/DICEMONGER.png"
+  },
+  "DUELIST": {
+    "image": "/game-assets/roles/DUELIST.png"
+  },
+  "GENIUS": {
+    "image": "/game-assets/roles/GENIUS.png"
+  },
+  "HECKLER": {
+    "image": "/game-assets/roles/HECKLER.png"
+  },
+  "EGG": {
+    "image": "/game-assets/roles/EGG.png"
+  },
+  "GUNK": {
+    "image": "/game-assets/roles/GUNK.png"
+  },
+  "HUGE_BABY": {
+    "image": "/game-assets/roles/HUGE_BABY.png"
+  },
+  "FLIP_FLOP": {
+    "image": "/game-assets/roles/FLIP_FLOP.png"
+  },
+  "HARE": {
+    "image": "/game-assets/roles/HARE.png"
+  },
+  "HYPNOTIST": {
+    "image": "/game-assets/roles/HYPNOTIST.png"
+  },
+  "INCHWORM": {
+    "image": "/game-assets/roles/INCHWORM.png"
+  },
+  "LEGS": {
+    "image": "/game-assets/roles/LEGS.png"
+  },
+  "MASTERMIND": {
+    "image": "/game-assets/roles/MASTERMIND.png"
+  },
+  "LACKEY": {
+    "image": "/game-assets/roles/LACKEY.png"
+  },
+  "LOVEABLE_LOSER": {
+    "image": "/game-assets/roles/LOVEABLE_LOSER.png"
+  },
+  "MOUTH": {
+    "image": "/game-assets/roles/MOUTH.png"
+  },
+  "LEAPTOAD": {
+    "image": "/game-assets/roles/LEAPTOAD.png"
+  },
+  "MAGICIAN": {
+    "image": "/game-assets/roles/MAGICIAN.png"
+  },
+  "PARTY_ANIMAL": {
+    "image": "/game-assets/roles/PARTY_ANIMAL.png"
+  },
+  "ROCKET_SCIENTIST": {
+    "image": "/game-assets/roles/ROCKET_SCIENTIST.png"
+  },
+  "SISYPHUS": {
+    "image": "/game-assets/roles/SISYPHUS.png"
+  },
+  "SUCKERFISH": {
+    "image": "/game-assets/roles/SUCKERFISH.png"
+  },
+  "ROMANTIC": {
+    "image": "/game-assets/roles/ROMANTIC.png"
+  },
+  "SKIPPER": {
+    "image": "/game-assets/roles/SKIPPER.png"
+  },
+  "THIRD_WHEEL": {
+    "image": "/game-assets/roles/THIRD_WHEEL.png"
+  },
+  "SCOOCHER": {
+    "image": "/game-assets/roles/SCOOCHER.png"
+  },
+  "STICKLER": {
+    "image": "/game-assets/roles/STICKLER.png"
+  },
+  "TWIN": {
+    "image": "/game-assets/roles/TWIN.png"
+  }
+}

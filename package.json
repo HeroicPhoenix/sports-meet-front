@@ -1,0 +1,28 @@
+{
+  "name": "sports-meet-front",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test:e2e": "playwright test",
+    "test:multiplayer": "node tests/multiplayer-acceptance.mjs"
+  },
+  "dependencies": {
+    "vue": "3.5.13",
+    "pinia": "3.0.1",
+    "vue-router": "4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.3",
+    "vite": "6.4.3",
+    "typescript": "5.8.3",
+    "vue-tsc": "2.2.8",
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.14.0",
+    "ws": "8.22.0"
+  },
+  "license": "Apache-2.0"
+}

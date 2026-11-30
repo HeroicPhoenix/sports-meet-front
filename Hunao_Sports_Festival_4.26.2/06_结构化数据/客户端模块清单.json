@@ -1,0 +1,21 @@
+[
+  "MADefine.ts",
+  "MADialogDiceConfirm.ts",
+  "MADialogInitRole.ts",
+  "MADialogPickConfirm.ts",
+  "MADialogPickDice.ts",
+  "MADialogPickMap.ts",
+  "MADialogPickRole.ts",
+  "MADialogPlayer.ts",
+  "MADialogRecord.ts",
+  "MAEntry.ts",
+  "MagicalAthlete",
+  "MALayerAnimation.ts",
+  "MALayerMap.ts",
+  "MARule.ts",
+  "MAViewDescription.ts",
+  "MAViewDice.ts",
+  "MAViewMap.ts",
+  "MAViewPlayer.ts",
+  "MAViewRole.ts"
+]

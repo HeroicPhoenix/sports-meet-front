@@ -1,0 +1,15 @@
+.git
+.idea
+.local
+.env
+.env.*
+node_modules
+target
+dist
+*.tsbuildinfo
+*.log
+docs
+tests
+
+# 原始素材包只用于来源核对，运行资源已精选到 public/game-assets。
+Hunao_Sports_Festival_4.26.2

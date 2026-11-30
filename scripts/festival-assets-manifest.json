@@ -1,0 +1,612 @@
+[
+  {
+    "source": "01_角色立绘/炼金术士.png",
+    "output": "public/game-assets/roles/ALCHEMIST.png",
+    "sha256": "4f756616e79a26bc98fbdbab67a1eb71ac0ed72c7e3eabcc816c2a0bfc2955b5"
+  },
+  {
+    "source": "01_角色立绘/飞艇.png",
+    "output": "public/game-assets/roles/BLIMP.png",
+    "sha256": "e52e0f705731c64c42cea9a42e4b3ec597bb17142443f6b6808fafa148adf8c8"
+  },
+  {
+    "source": "01_角色立绘/教练.png",
+    "output": "public/game-assets/roles/COACH.png",
+    "sha256": "9967f537e267ec8ea88bf466937c697088b26c770263b1f40f4962736c1f3003"
+  },
+  {
+    "source": "01_角色立绘/芭芭雅嘎.png",
+    "output": "public/game-assets/roles/BABA_YAGA.png",
+    "sha256": "f57eaf1ed3faad48e97be3d481f83f001efd739ddadbbac3e3545b075db19f9a"
+  },
+  {
+    "source": "01_角色立绘/半人马.png",
+    "output": "public/game-assets/roles/CENTAUR.png",
+    "sha256": "2c3fa8083ae35be1419cacccfb32914ea272a9c7bf5dc9aa717bff02a950694e"
+  },
+  {
+    "source": "01_角色立绘/模仿猫.png",
+    "output": "public/game-assets/roles/COPYCAT.png",
+    "sha256": "2abc8752db8807c7b4019534cca5a33e98074017c123c3957a7632d24d7cc0b8"
+  },
+  {
+    "source": "01_角色立绘/香蕉人.png",
+    "output": "public/game-assets/roles/BANANA.png",
+    "sha256": "115a4bc193fb2458aeb08f1ee5a100a8713f98399b830faf72992c55a23de9e3"
+  },
+  {
+    "source": "01_角色立绘/拉拉队.png",
+    "output": "public/game-assets/roles/CHEERLEADER.png",
+    "sha256": "ac047d9e03c8e633ac7a6fef808c06fc4c4478b0acbd5923361d4e27fdb7003e"
+  },
+  {
+    "source": "01_角色立绘/骰子商人.png",
+    "output": "public/game-assets/roles/DICEMONGER.png",
+    "sha256": "6048d9ef5415023a8a7432c35d2a8f8647a38849e16863a11ae761c3c4f13f26"
+  },
+  {
+    "source": "01_角色立绘/决斗者.png",
+    "output": "public/game-assets/roles/DUELIST.png",
+    "sha256": "7c84ffbfc451cfe6692ba404678505bfc44b535da5d4d0c86ecb43c9b810159f"
+  },
+  {
+    "source": "01_角色立绘/天才.png",
+    "output": "public/game-assets/roles/GENIUS.png",
+    "sha256": "930689825447c852c1294c860a85c6cf5e0aacecfe3b10a5f6c1e787eaa58873"
+  },
+  {
+    "source": "01_角色立绘/乐子人.png",
+    "output": "public/game-assets/roles/HECKLER.png",
+    "sha256": "0f634b6c22d478ea09fd40c650303534a2a4b28fddf85ef0786deb3bdc1dda27"
+  },
+  {
+    "source": "01_角色立绘/蛋蛋.png",
+    "output": "public/game-assets/roles/EGG.png",
+    "sha256": "f69efe36fe444be7b100c07845157beafe862ea172f2251cec97bab39a3533cf"
+  },
+  {
+    "source": "01_角色立绘/黏糊糊.png",
+    "output": "public/game-assets/roles/GUNK.png",
+    "sha256": "95c1b537c55b5bd9211b1f9e5fb8e9f335bccccdad44e810c499e132937713da"
+  },
+  {
+    "source": "01_角色立绘/巨婴.png",
+    "output": "public/game-assets/roles/HUGE_BABY.png",
+    "sha256": "599873836dc62df861dba58685a1fa7d0a9dfbc9beddd86dca748491b6c0aed7"
+  },
+  {
+    "source": "01_角色立绘/人字拖.png",
+    "output": "public/game-assets/roles/FLIP_FLOP.png",
+    "sha256": "bc08c248698249a39ff54c805fbc3d92b10e02e8bee8aaf3a72ad6585df2dc11"
+  },
+  {
+    "source": "01_角色立绘/飞兔.png",
+    "output": "public/game-assets/roles/HARE.png",
+    "sha256": "0dc24eea7e0c37456e5326c27dd805420153b979301b5dd04ca2285bd30717f1"
+  },
+  {
+    "source": "01_角色立绘/催眠大师.png",
+    "output": "public/game-assets/roles/HYPNOTIST.png",
+    "sha256": "05850c655fad95817c2dd455feb9a053640604cd32b185d14cfdde95a177eb14"
+  },
+  {
+    "source": "01_角色立绘/蠕虫.png",
+    "output": "public/game-assets/roles/INCHWORM.png",
+    "sha256": "3476362dc09e1366d8fbd28cd325674c41e939318b777fd2a6bac14fca515cae"
+  },
+  {
+    "source": "01_角色立绘/大长腿.png",
+    "output": "public/game-assets/roles/LEGS.png",
+    "sha256": "6d76e9f53233f6628e06d6763132d676262dd03c4762ad93338b2676eed933bc"
+  },
+  {
+    "source": "01_角色立绘/幕后黑手.png",
+    "output": "public/game-assets/roles/MASTERMIND.png",
+    "sha256": "e40940c21461ab2bdcc31d1b36c36a96f74b632a8e2ce674a2b6619cda988a2d"
+  },
+  {
+    "source": "01_角色立绘/狗腿子.png",
+    "output": "public/game-assets/roles/LACKEY.png",
+    "sha256": "261d4e158bebb98c60241f0e78ecceaa6771ecae37c329a7397229ec6bc7f23d"
+  },
+  {
+    "source": "01_角色立绘/小可怜.png",
+    "output": "public/game-assets/roles/LOVEABLE_LOSER.png",
+    "sha256": "2a0fa3e6ec87214da64f79ac9d7f4045ee3ead7523f47e1df5aa13b6977853e6"
+  },
+  {
+    "source": "01_角色立绘/大嘴巴.png",
+    "output": "public/game-assets/roles/MOUTH.png",
+    "sha256": "11c6e314e0b7fec949fe902a7942b2b1c23a24f376f151290326aa1b20c1335b"
+  },
+  {
+    "source": "01_角色立绘/跳跳蛙.png",
+    "output": "public/game-assets/roles/LEAPTOAD.png",
+    "sha256": "bd4e6859f7b951d60a43b2c6185942dd80e505ba08e3f11af5d2d9d36c2aec92"
+  },
+  {
+    "source": "01_角色立绘/魔术师.png",
+    "output": "public/game-assets/roles/MAGICIAN.png",
+    "sha256": "c7ee93ec7db7d3e4feb1ccacab1c18cf5f5e197ac2bef689b200985c061866e9"
+  },
+  {
+    "source": "01_角色立绘/派对高手.png",
+    "output": "public/game-assets/roles/PARTY_ANIMAL.png",
+    "sha256": "ac2e31dac775e800c73cb04c536037888a36e35063dc34a759ee7c879c27c764"
+  },
+  {
+    "source": "01_角色立绘/火箭专家.png",
+    "output": "public/game-assets/roles/ROCKET_SCIENTIST.png",
+    "sha256": "7afbf61ed552514de31cb3469dfec6e1b15b87c5619389ad1cbc06dd640d8f77"
+  },
+  {
+    "source": "01_角色立绘/西西弗斯.png",
+    "output": "public/game-assets/roles/SISYPHUS.png",
+    "sha256": "b6b187f2e4fed7e9de6388087b2b1335c40f21bbd915e8b326623f0c51ab0d98"
+  },
+  {
+    "source": "01_角色立绘/吸盘鱼.png",
+    "output": "public/game-assets/roles/SUCKERFISH.png",
+    "sha256": "88da3fc81e1b3868342edbe2cabd081fa30caa83eb5b87714fe07cfbc9b97cd2"
+  },
+  {
+    "source": "01_角色立绘/恋爱脑.png",
+    "output": "public/game-assets/roles/ROMANTIC.png",
+    "sha256": "6ec88c7230a7b736b8b7bc69b878857794177ccddf5539a80d83de2bb64b360f"
+  },
+  {
+    "source": "01_角色立绘/船长.png",
+    "output": "public/game-assets/roles/SKIPPER.png",
+    "sha256": "1efc1184ef282f8c1e57f37f0fff9a3a64a88338d1d11bc4d215bde6017d798e"
+  },
+  {
+    "source": "01_角色立绘/电灯泡.png",
+    "output": "public/game-assets/roles/THIRD_WHEEL.png",
+    "sha256": "6894e156bb68ee098f2e7e6513602f4ddfcaf2e473cbce40f824163d31c0e037"
+  },
+  {
+    "source": "01_角色立绘/蹭蹭狗.png",
+    "output": "public/game-assets/roles/SCOOCHER.png",
+    "sha256": "b8dfb6b97e0da9656401a824731674aa8a0756bd123f3d08dc6b4ae0207c9a6a"
+  },
+  {
+    "source": "01_角色立绘/死脑筋.png",
+    "output": "public/game-assets/roles/STICKLER.png",
+    "sha256": "b722c17b458afcba0fca83cc1e441307ac901abbf46b984575a64ee5c543d5cc"
+  },
+  {
+    "source": "01_角色立绘/双胞胎.png",
+    "output": "public/game-assets/roles/TWIN.png",
+    "sha256": "4abe4285d20349ad8357319661218fbe76641f09a7089b114facbb2f52a5b461"
+  },
+  {
+    "source": "05_音频/audio_bubble.mp3",
+    "output": "public/game-assets/audio/audio_bubble.mp3",
+    "sha256": "18ba5f82fc3ca617b034226a3c3ccf0c2a5ed21e53c799cdde222ab63adf62e5"
+  },
+  {
+    "source": "05_音频/audio_background.mp3",
+    "output": "public/game-assets/audio/audio_background.mp3",
+    "sha256": "5843183e2d4b20a968451a9044acd73d170280cd749804f83a3d71908ad14691"
+  },
+  {
+    "source": "05_音频/audio_hurray.mp3",
+    "output": "public/game-assets/audio/audio_hurray.mp3",
+    "sha256": "f3e48e28bd8d6d3b4ee6531dbe664633bf8235c20d0f5b1504ffc80840d61755"
+  },
+  {
+    "source": "05_音频/audio_clock.mp3",
+    "output": "public/game-assets/audio/audio_clock.mp3",
+    "sha256": "dfa779401a0a7020e1da72c8b53e3617256a818e6bc840c6983ca07d27433e31"
+  },
+  {
+    "source": "05_音频/audio_walk.mp3",
+    "output": "public/game-assets/audio/audio_walk.mp3",
+    "sha256": "b9336d59f15d571de8737a3d6ead0438216e9174956a75a2eff057a7bc1d2fc9"
+  },
+  {
+    "source": "05_音频/audio_dice.mp3",
+    "output": "public/game-assets/audio/audio_dice.mp3",
+    "sha256": "22b5f41c27c388d3cb8d179a57c25199987110aae6cff519416b683e1b898c81"
+  },
+  {
+    "source": "05_音频/audio_action.mp3",
+    "output": "public/game-assets/audio/audio_action.mp3",
+    "sha256": "a63d36c001fd701a40fd83fedae07c5332e7efb2782c3a0b62a79c73e97b3df4"
+  },
+  {
+    "source": "05_音频/audio_round.mp3",
+    "output": "public/game-assets/audio/audio_round.mp3",
+    "sha256": "075bf993150b969a43d8062c9d6f300f86a5708f87e06746a36245a66035c7b5"
+  },
+  {
+    "source": "05_音频/audio_float.mp3",
+    "output": "public/game-assets/audio/audio_float.mp3",
+    "sha256": "e13c2c6031c4d226f938c4d77374aa7d8e16f133431382178092b027e9703e17"
+  },
+  {
+    "source": "05_音频/audio_scroll.mp3",
+    "output": "public/game-assets/audio/audio_scroll.mp3",
+    "sha256": "31269d40e932423dc63ca72ea52b4acddffd0c0c266730b5e537bc0dae5ee5ef"
+  },
+  {
+    "source": "05_音频/audio_dice_result.mp3",
+    "output": "public/game-assets/audio/audio_dice_result.mp3",
+    "sha256": "912f713c728e2d818c0214299570e7d31321fb532edbd891f8820989a307e4c6"
+  },
+  {
+    "source": "05_音频/audio_bomb.mp3",
+    "output": "public/game-assets/audio/audio_bomb.mp3",
+    "sha256": "d4155f6e0492f281fc2614ed589f6126325d925da84a4760c7ffcd36ee48530a"
+  },
+  {
+    "source": "04_地图与界面/座位标记/seat_6.png",
+    "output": "public/game-assets/ui/seat_6.png",
+    "sha256": "74799744c0fac8270785b69ac2ed47e259bc472d4cfb9539373e32d8fe368239"
+  },
+  {
+    "source": "04_地图与界面/座位标记/seat_5.png",
+    "output": "public/game-assets/ui/seat_5.png",
+    "sha256": "9f5e4672882523ef990155106e76b66054f51f3adc97273cc74d44999b7aac9f"
+  },
+  {
+    "source": "04_地图与界面/座位标记/seat_4.png",
+    "output": "public/game-assets/ui/seat_4.png",
+    "sha256": "0c83d56a8c7eda7b4504b2d87e8c716542c1350199e2bcfc5d72cd775c07fd03"
+  },
+  {
+    "source": "04_地图与界面/座位标记/seat_1.png",
+    "output": "public/game-assets/ui/seat_1.png",
+    "sha256": "7eb84df129d29b94917b8ea2df06646ed4911c08911729a4d2bd1fc9091fd8a1"
+  },
+  {
+    "source": "04_地图与界面/座位标记/seat_3.png",
+    "output": "public/game-assets/ui/seat_3.png",
+    "sha256": "3164d90f55bbf8726603e7615d2e6f188d1b13d1229e2bba9e31fc00768fa551"
+  },
+  {
+    "source": "04_地图与界面/座位标记/seat_2.png",
+    "output": "public/game-assets/ui/seat_2.png",
+    "sha256": "265ec3100ffa298d29717268875d354162276708fe950c0be28bd206d9b8f544"
+  },
+  {
+    "source": "04_地图与界面/赛道格子/brick_5.png",
+    "output": "public/game-assets/ui/brick_5.png",
+    "sha256": "38941552405e522bd7c310b1096400b4ad26d50c58bc2b5ccfdaefc3c304b9e4"
+  },
+  {
+    "source": "04_地图与界面/赛道格子/brick_4.png",
+    "output": "public/game-assets/ui/brick_4.png",
+    "sha256": "cabf245439c9ce6f8b1a4b6bc1da7ae336d5e101f45867aeb3f7c4b6fd2173c8"
+  },
+  {
+    "source": "04_地图与界面/赛道格子/brick_3.png",
+    "output": "public/game-assets/ui/brick_3.png",
+    "sha256": "77a323bdbdae1ac6a805f8abf291071d000b078aaa301a43ca70b697acac174e"
+  },
+  {
+    "source": "04_地图与界面/赛道格子/brick_2.png",
+    "output": "public/game-assets/ui/brick_2.png",
+    "sha256": "00a5df1ade01e4cf4b150ff6c22a22709bb3f7f42de73653582b3295ae006fd9"
+  },
+  {
+    "source": "04_地图与界面/赛道格子/brick_black.png",
+    "output": "public/game-assets/ui/brick_black.png",
+    "sha256": "3838fb309e304f334bc67578906dbddeeec34f5a256ca95a8fca2eae50a63dc6"
+  },
+  {
+    "source": "04_地图与界面/赛道格子/brick_1.png",
+    "output": "public/game-assets/ui/brick_1.png",
+    "sha256": "77f0bb60a2b17203b73c32caea01ae3ca87924159041dcf86aab1d7b91a5d28d"
+  },
+  {
+    "source": "04_地图与界面/赛道格子/brick_white.png",
+    "output": "public/game-assets/ui/brick_white.png",
+    "sha256": "1b8a31dfc798f3145c65efc53df68ef0459f49c580989c75e75263de31642802"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/map_score.png",
+    "output": "public/game-assets/ui/map_score.png",
+    "sha256": "893df2a08b58fb3578c539ed67c80f5c8ff49f3b5cbf472486cc7a6655184c83"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/map_move.png",
+    "output": "public/game-assets/ui/map_move.png",
+    "sha256": "9893081f2f8a92e7605028cb2143cf094c9d4b02ef2c10f15104c6cd51999b42"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/icon_score.png",
+    "output": "public/game-assets/ui/icon_score.png",
+    "sha256": "d75f53c7cfbdcfdf0f0b38954c87ea374cbd0afad3030852402d6b4e9d3f893d"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/map_trip.png",
+    "output": "public/game-assets/ui/map_trip.png",
+    "sha256": "cfe07768ffc3a70f796c3bafde6755c549d288f32f5cbee3f175c82deef7c22f"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/map_final.png",
+    "output": "public/game-assets/ui/map_final.png",
+    "sha256": "849c5b167bfb2f67a9f01f1606496acabb9b238ae241baaaa0039b97cf0a057a"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/rank_2.png",
+    "output": "public/game-assets/ui/rank_2.png",
+    "sha256": "63d6a3a843d89ec9530619bbca490dfd17ea268c311387d37669e49441f156be"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/icon_round.png",
+    "output": "public/game-assets/ui/icon_round.png",
+    "sha256": "a69266afb8a296c801d7023966dc1d28fdd3a336042e2747e3fff7e4f3ef56ed"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/rank_1.png",
+    "output": "public/game-assets/ui/rank_1.png",
+    "sha256": "7b86d917ffc538463d9d6ccf7efa8d0a98e0d9e922a5f639205ea8fce6a3a234"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/mask_trip.png",
+    "output": "public/game-assets/ui/mask_trip.png",
+    "sha256": "42bdf603eef5e2e338128157e02ffe9f485ecd00e0c2e2de6b234234f2889a95"
+  },
+  {
+    "source": "04_地图与界面/其他界面素材/background_skill.png",
+    "output": "public/game-assets/ui/background_skill.png",
+    "sha256": "6248ab1b7988560c2d348f21944ea4304b7b2203c262396c97eeddc985f57a7c"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_36.png",
+    "output": "public/game-assets/fireworks/fireworks_36.png",
+    "sha256": "d7c0c7dbe0d144778e7f3469eedbda5bd668c5b4b8fda8541ea050bfc3d8f69a"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_22.png",
+    "output": "public/game-assets/fireworks/fireworks_22.png",
+    "sha256": "c93d01b91967a92b8ce01b8cd1e3f26f044d9242044e5a67ce5739e452f200c6"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_23.png",
+    "output": "public/game-assets/fireworks/fireworks_23.png",
+    "sha256": "c357a8c701e422e447f99b1e33eae8e85f1466aca25cafea2f8808a0bdd7f9e8"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_37.png",
+    "output": "public/game-assets/fireworks/fireworks_37.png",
+    "sha256": "8179b3f5b34613e1317c7dbf479b86a208d61b2c237b36879c92f3cc2c465701"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_21.png",
+    "output": "public/game-assets/fireworks/fireworks_21.png",
+    "sha256": "eb369040c519b6f44d858fc947cb50e6a10f003fdc72975e03e1a87c004cad2f"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_35.png",
+    "output": "public/game-assets/fireworks/fireworks_35.png",
+    "sha256": "523a744490678f398b4094e4fa472cfc645a6313ee5349ff221e7e29df963099"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_34.png",
+    "output": "public/game-assets/fireworks/fireworks_34.png",
+    "sha256": "e7263557f100f82f138a4c61dce4a20cb18fde179e21c170899de4f2e206e9fd"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_20.png",
+    "output": "public/game-assets/fireworks/fireworks_20.png",
+    "sha256": "da075303fee747d7fe93372a3e2188577016cdf062dceea16e3b0c8a208ca243"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_18.png",
+    "output": "public/game-assets/fireworks/fireworks_18.png",
+    "sha256": "de4507b05537093df5bcf86bd953b19b98ac4d67c0884b38a4d40ac75ca478a2"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_24.png",
+    "output": "public/game-assets/fireworks/fireworks_24.png",
+    "sha256": "d2bc8f4267a891fffc87a0dabfdd8f20db2f16d5bf99cc6e7dce3822f1a46068"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_30.png",
+    "output": "public/game-assets/fireworks/fireworks_30.png",
+    "sha256": "9ce9fb96edb973df0b9c29d3a5dec9b8b5b8dd7f71f46c1d8934d1f2b0abe160"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_31.png",
+    "output": "public/game-assets/fireworks/fireworks_31.png",
+    "sha256": "8ff57c71d8854d9446bc936bb125ecea8feb864cf7933fccf61be66f79278375"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_25.png",
+    "output": "public/game-assets/fireworks/fireworks_25.png",
+    "sha256": "c14a4613fa610494b5860e99899c1ec319ddf6031139e65b2ef1203b5855d6e9"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_19.png",
+    "output": "public/game-assets/fireworks/fireworks_19.png",
+    "sha256": "f52675c91ee804fe24db4257509c3e99032f65a7e044451724e2edc536ff4982"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_33.png",
+    "output": "public/game-assets/fireworks/fireworks_33.png",
+    "sha256": "75f732ae3541e1a929310705e554dbf1b4f46ceaca69209d9891249d06399011"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_27.png",
+    "output": "public/game-assets/fireworks/fireworks_27.png",
+    "sha256": "356bc0576a7a82e1d2d472027e3bc4bab64922285aafb70f26df6b9bad2e2360"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_26.png",
+    "output": "public/game-assets/fireworks/fireworks_26.png",
+    "sha256": "c3f35867d79555928e8e3a0377f545835aff1c7a191fa1855aec4f5b9800134a"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_32.png",
+    "output": "public/game-assets/fireworks/fireworks_32.png",
+    "sha256": "dd0fbade66f561021dfa73eccdd591c942346d47399768c6c9aaf644a2833841"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_41.png",
+    "output": "public/game-assets/fireworks/fireworks_41.png",
+    "sha256": "d86a7d9c41beefe6937f056af4ac968396fa7c72836594c8015232e5ea9a770e"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_40.png",
+    "output": "public/game-assets/fireworks/fireworks_40.png",
+    "sha256": "f55baa86a345d34517c836f491f7816bef20531a61873eb44d1f02a0436a7e64"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_42.png",
+    "output": "public/game-assets/fireworks/fireworks_42.png",
+    "sha256": "5cbc0042370988392c2e516a8a6722bd34ea6bfa5f03b0999e44e4b8f749a41a"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_43.png",
+    "output": "public/game-assets/fireworks/fireworks_43.png",
+    "sha256": "69e84db20d44f0501337b47d6230bdd75d1c8e9d424aa0a3885d65aeb410f5cd"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_47.png",
+    "output": "public/game-assets/fireworks/fireworks_47.png",
+    "sha256": "0ab769ba0564cb9c888e11fa0717820eac559c1ba73f2df838c158858c541c2e"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_46.png",
+    "output": "public/game-assets/fireworks/fireworks_46.png",
+    "sha256": "a77b56153c25aceeebd53295b7b49fded0c74684eaba19f350f83ca949108dd2"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_50.png",
+    "output": "public/game-assets/fireworks/fireworks_50.png",
+    "sha256": "08bd244cf8c5ae5277da63e1429c9017a1f8e873c5103b78948c5e6344e5772d"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_44.png",
+    "output": "public/game-assets/fireworks/fireworks_44.png",
+    "sha256": "e4c62b08efa42fa32f36d9d0cc69c56778af44e0619f0c352c0492062793a16b"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_9.png",
+    "output": "public/game-assets/fireworks/fireworks_9.png",
+    "sha256": "ee3b7667e3e38e8f127f2eb64a65ec16eb52a3f462d0fdcab5b2ab6330c4822d"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_8.png",
+    "output": "public/game-assets/fireworks/fireworks_8.png",
+    "sha256": "023878d1b0eb4b428ea9ff6a0ea6bc7e2caabbc4b70171c63e1a79bc36fe9405"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_45.png",
+    "output": "public/game-assets/fireworks/fireworks_45.png",
+    "sha256": "7d6260b40a762fb6f088645c2f640f1399d0608da95c93436b6a5405fd62408d"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_48.png",
+    "output": "public/game-assets/fireworks/fireworks_48.png",
+    "sha256": "08bd244cf8c5ae5277da63e1429c9017a1f8e873c5103b78948c5e6344e5772d"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_5.png",
+    "output": "public/game-assets/fireworks/fireworks_5.png",
+    "sha256": "a16cd529429fac1e5991a843b09851525631b2e2903afb08b714679535966b72"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_4.png",
+    "output": "public/game-assets/fireworks/fireworks_4.png",
+    "sha256": "58153d9376f2e18de8bfa41182a394e89d4a5dfb67a0041948bed2821bdedc44"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_49.png",
+    "output": "public/game-assets/fireworks/fireworks_49.png",
+    "sha256": "08bd244cf8c5ae5277da63e1429c9017a1f8e873c5103b78948c5e6344e5772d"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_6.png",
+    "output": "public/game-assets/fireworks/fireworks_6.png",
+    "sha256": "578c4626fb2849dc614bdf46923638433b6820fb7357b30cd2d78100ec93bcc0"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_7.png",
+    "output": "public/game-assets/fireworks/fireworks_7.png",
+    "sha256": "9ce58b8b352080be7c174d87d45e16f6d1781585265e87eee50f99d588760966"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_3.png",
+    "output": "public/game-assets/fireworks/fireworks_3.png",
+    "sha256": "4143bef45f0db68fc6ee10f78337f2ec109721fb96fbc37c01e2b23f937ae5f2"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_2.png",
+    "output": "public/game-assets/fireworks/fireworks_2.png",
+    "sha256": "53a29b5415e1bde0225d4606ebc3c7f616226e041b702748f4dac86e93faf955"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_0.png",
+    "output": "public/game-assets/fireworks/fireworks_0.png",
+    "sha256": "08bd244cf8c5ae5277da63e1429c9017a1f8e873c5103b78948c5e6344e5772d"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_1.png",
+    "output": "public/game-assets/fireworks/fireworks_1.png",
+    "sha256": "b455bdc39e35955e3eebe6cfdb0b29c8c0befe320077ae2c6230429eb3b2fe11"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_17.png",
+    "output": "public/game-assets/fireworks/fireworks_17.png",
+    "sha256": "dfa72a051eeb8ff715c3d509fbf82b543ff3eef9a47af21d8557bff7a3797554"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_16.png",
+    "output": "public/game-assets/fireworks/fireworks_16.png",
+    "sha256": "d64dcbf67215b767b868526ae9f61aea643191ad6632801e2d0b4ce67d93af24"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_14.png",
+    "output": "public/game-assets/fireworks/fireworks_14.png",
+    "sha256": "92c2b36dad127587cffa63fe924523d28ba60b20c24b145269a127d9ad349c61"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_28.png",
+    "output": "public/game-assets/fireworks/fireworks_28.png",
+    "sha256": "34842ab269b1d4eb67a6791d657591bb53321e30af8b82e414c4c24e3f7fc076"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_29.png",
+    "output": "public/game-assets/fireworks/fireworks_29.png",
+    "sha256": "1af68566692f8aee4f58105978e09151e6431329350007a7671070b564a0a7c6"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_15.png",
+    "output": "public/game-assets/fireworks/fireworks_15.png",
+    "sha256": "c1b7f16712ddd84a5c8bc96f76fdf2bc8ba648d0741861f77a617362f7735e0c"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_39.png",
+    "output": "public/game-assets/fireworks/fireworks_39.png",
+    "sha256": "101c39a35341140559a37c90a36c2ca6703c2a2b22466d9200921fdaca4dcb51"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_11.png",
+    "output": "public/game-assets/fireworks/fireworks_11.png",
+    "sha256": "a409b56644e42c0c4888654c2487648727dde7fc2011ebcde57d79771002ae2e"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_10.png",
+    "output": "public/game-assets/fireworks/fireworks_10.png",
+    "sha256": "98844fcac3483a98faf11f3cf59637578fd10402fdb86c850d2caa400817c85c"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_38.png",
+    "output": "public/game-assets/fireworks/fireworks_38.png",
+    "sha256": "91171ac43cfbadc7424cbc16595cd77a86fb6d3c2e53b57169d564ff12f21512"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_12.png",
+    "output": "public/game-assets/fireworks/fireworks_12.png",
+    "sha256": "ee08582a8efb74b05ad5a3ab2d64f15b1891fe6e6d973a5c7a88e6cc0513fedd"
+  },
+  {
+    "source": "03_烟花动画帧/fireworks_13.png",
+    "output": "public/game-assets/fireworks/fireworks_13.png",
+    "sha256": "e1e953ca7bc203478acc77a58708c19ef8defec00a6927d1c8ccf55215de4e52"
+  }
+]

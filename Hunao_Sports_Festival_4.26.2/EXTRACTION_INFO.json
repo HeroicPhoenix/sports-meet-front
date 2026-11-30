@@ -1,0 +1,10 @@
+{
+  "source_apk": "ZSYX_4_26_2.apk",
+  "source_apk_bytes": 128417197,
+  "source_apk_sha256": "2935869dda4b5789a03dd4b0b2b721b1ca38c2204852bc4763d56e3f40de10a6",
+  "package": "com.yrt.game.board",
+  "app_version": "4.26.2",
+  "target_bundle": "MagicalAthlete",
+  "engine": "Cocos Creator 3.8.7",
+  "script_decryption": "XXTEA + gzip（已输出 index.decrypted.js）"
+}

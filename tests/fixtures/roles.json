@@ -1,0 +1,218 @@
+[
+  {
+    "id": "ALCHEMIST",
+    "name": "炼金术士",
+    "description": "我的投掷结果为1或2时，可以改为前进4格",
+    "sourceRef": "SRC-07-R01"
+  },
+  {
+    "id": "BLIMP",
+    "name": "飞艇",
+    "description": "赛程前半段（<15），我的投掷移动步数+3。赛程后半段（≥15），我的投掷移动步数-1",
+    "sourceRef": "SRC-07-R02"
+  },
+  {
+    "id": "COACH",
+    "name": "教练",
+    "description": "停留在我地盘中的所有选手（包括我），投掷移动步数+1",
+    "sourceRef": "SRC-07-R03"
+  },
+  {
+    "id": "BABA_YAGA",
+    "name": "芭芭雅嘎",
+    "description": "任何选手停留在我的地盘，或者我停留在任何选手的地盘，对方被绊倒",
+    "sourceRef": "SRC-07-R04"
+  },
+  {
+    "id": "CENTAUR",
+    "name": "半人马",
+    "description": "我超过任何对手时，对方后退2格",
+    "sourceRef": "SRC-07-R05"
+  },
+  {
+    "id": "COPYCAT",
+    "name": "模仿猫",
+    "description": "我复制目前处于第一名的选手的能力。若有多名选手，我可以选择其中1名",
+    "sourceRef": "SRC-07-R06"
+  },
+  {
+    "id": "BANANA",
+    "name": "香蕉人",
+    "description": "任何超过我的选手，对方被绊倒",
+    "sourceRef": "SRC-07-R07"
+  },
+  {
+    "id": "CHEERLEADER",
+    "name": "拉拉队",
+    "description": "我的回合开始时，可以让最落后地盘中的所有选手前进2格，且我前进1格",
+    "sourceRef": "SRC-07-R08"
+  },
+  {
+    "id": "DICEMONGER",
+    "name": "骰子商人",
+    "description": "我为所有选手提供1次额外的重新投掷机会。若对手使用该机会，则我前进1格",
+    "sourceRef": "SRC-07-R09"
+  },
+  {
+    "id": "DUELIST",
+    "name": "决斗者",
+    "description": "任何选手与我处于同一地盘时，可以与其决斗。双方各投掷1个骰子，点数高者前进2格，平局时我获胜",
+    "sourceRef": "SRC-07-R10"
+  },
+  {
+    "id": "GENIUS",
+    "name": "天才",
+    "description": "我的回合开始时，预测我的投掷结果，若猜对则进行额外1个回合",
+    "sourceRef": "SRC-07-R11"
+  },
+  {
+    "id": "HECKLER",
+    "name": "乐子人",
+    "description": "任何选手回合开始前后的距离相差不超过1格时，我前进2格",
+    "sourceRef": "SRC-07-R12"
+  },
+  {
+    "id": "EGG",
+    "name": "蛋蛋",
+    "description": "比赛开始时，抽取3名新角色，选择1名变成TA",
+    "sourceRef": "SRC-07-R13"
+  },
+  {
+    "id": "GUNK",
+    "name": "黏糊糊",
+    "description": "对手的投掷移动步数-1",
+    "sourceRef": "SRC-07-R14"
+  },
+  {
+    "id": "HUGE_BABY",
+    "name": "巨婴",
+    "description": "除起点与终点外，任何选手不得停留在我的地盘，若停留则传送至我的身后，且过程中不算作与我停留在一起",
+    "sourceRef": "SRC-07-R15"
+  },
+  {
+    "id": "FLIP_FLOP",
+    "name": "人字拖",
+    "description": "我可以放弃投掷骰子，改为与任意一名对手交换位置",
+    "sourceRef": "SRC-07-R16"
+  },
+  {
+    "id": "HARE",
+    "name": "飞兔",
+    "description": "我的回合开始时，若我是第一名且孤身一人，则跳过回合。我的投掷移动步数+2",
+    "sourceRef": "SRC-07-R17"
+  },
+  {
+    "id": "HYPNOTIST",
+    "name": "催眠大师",
+    "description": "我的回合开始时，可以将任意1名对手传送到我的地盘",
+    "sourceRef": "SRC-07-R18"
+  },
+  {
+    "id": "INCHWORM",
+    "name": "蠕虫",
+    "description": "对手投掷出1时，跳过TA的回合，改为我前进1格",
+    "sourceRef": "SRC-07-R19"
+  },
+  {
+    "id": "LEGS",
+    "name": "大长腿",
+    "description": "我可以放弃投掷骰子，改为前进5格",
+    "sourceRef": "SRC-07-R20"
+  },
+  {
+    "id": "MASTERMIND",
+    "name": "幕后黑手",
+    "description": "我的第一回合开始时，预测第一名选手。若猜对则比赛立刻结束，且我获得第二名",
+    "sourceRef": "SRC-07-R21"
+  },
+  {
+    "id": "LACKEY",
+    "name": "狗腿子",
+    "description": "对手投掷出6时，在TA移动前，我前进2格",
+    "sourceRef": "SRC-07-R22"
+  },
+  {
+    "id": "LOVEABLE_LOSER",
+    "name": "小可怜",
+    "description": "我的回合开始时，若我是最后一名且孤身一人，则分数+1",
+    "sourceRef": "SRC-07-R23"
+  },
+  {
+    "id": "MOUTH",
+    "name": "大嘴巴",
+    "description": "我停留在任何选手的地盘，且对方孤身一人，吃掉对方（直接淘汰）",
+    "sourceRef": "SRC-07-R24"
+  },
+  {
+    "id": "LEAPTOAD",
+    "name": "跳跳蛙",
+    "description": "我主动移动（投掷骰子、地图效果、对决胜利）时，跳过其他选手的地盘",
+    "sourceRef": "SRC-07-R25"
+  },
+  {
+    "id": "MAGICIAN",
+    "name": "魔术师",
+    "description": "我有2次额外的重新投掷机会",
+    "sourceRef": "SRC-07-R26"
+  },
+  {
+    "id": "PARTY_ANIMAL",
+    "name": "派对高手",
+    "description": "我的回合开始时，所有对手向我移动1格。每有1名其他选手在我的地盘，我的投掷移动步数+1",
+    "sourceRef": "SRC-07-R27"
+  },
+  {
+    "id": "ROCKET_SCIENTIST",
+    "name": "火箭专家",
+    "description": "我可以前进双倍的“投掷结果”步数，然后绊倒",
+    "sourceRef": "SRC-07-R28"
+  },
+  {
+    "id": "SISYPHUS",
+    "name": "西西弗斯",
+    "description": "比赛开始时，分数+4。若我的投掷结果为6，则分数-1，并传送回起点",
+    "sourceRef": "SRC-07-R29"
+  },
+  {
+    "id": "SUCKERFISH",
+    "name": "吸盘鱼",
+    "description": "我的地盘中若有任意对手移动，我可以选择跟随TA",
+    "sourceRef": "SRC-07-R30"
+  },
+  {
+    "id": "ROMANTIC",
+    "name": "恋爱脑",
+    "description": "任何选手停留在某个地盘时，若地盘中恰好有2名选手，则我前进1格。若玩家同时移动，不会触发我的效果",
+    "sourceRef": "SRC-07-R31"
+  },
+  {
+    "id": "SKIPPER",
+    "name": "船长",
+    "description": "任何选手投掷出1时，下个回合由我开始继续游戏",
+    "sourceRef": "SRC-07-R32"
+  },
+  {
+    "id": "THIRD_WHEEL",
+    "name": "电灯泡",
+    "description": "我的回合开始时，我可以传送到任何恰好有2名选手的地盘",
+    "sourceRef": "SRC-07-R33"
+  },
+  {
+    "id": "SCOOCHER",
+    "name": "蹭蹭狗",
+    "description": "任何选手发动能力时，我前进1格",
+    "sourceRef": "SRC-07-R34"
+  },
+  {
+    "id": "STICKLER",
+    "name": "死脑筋",
+    "description": "对手必须移动与终点距离恰好相同的步数才可以冲线，否则不能移动",
+    "sourceRef": "SRC-07-R35"
+  },
+  {
+    "id": "TWIN",
+    "name": "双胞胎",
+    "description": "比赛开始时，从之前所有比赛获胜的选手中，选择1名变成TA",
+    "sourceRef": "SRC-07-R36"
+  }
+]

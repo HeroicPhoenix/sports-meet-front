@@ -1,0 +1,86 @@
+[
+  {
+    "name": "audio_action",
+    "logical_path": "audio/audio_action",
+    "uuid": "17ef5209-9ef6-47dd-965b-40c954a8512f",
+    "output": "05_音频/audio_action.mp3",
+    "bytes": 3464
+  },
+  {
+    "name": "audio_clock",
+    "logical_path": "audio/audio_clock",
+    "uuid": "221d203c-44b4-4a26-9d35-caae9cf3878a",
+    "output": "05_音频/audio_clock.mp3",
+    "bytes": 16107
+  },
+  {
+    "name": "audio_bomb",
+    "logical_path": "audio/audio_bomb",
+    "uuid": "378ec691-1e4c-44a9-bc87-9ac322631a0e",
+    "output": "05_音频/audio_bomb.mp3",
+    "bytes": 11453
+  },
+  {
+    "name": "audio_bubble",
+    "logical_path": "audio/audio_bubble",
+    "uuid": "44a54467-89be-42fb-a364-b7a31e0d4f05",
+    "output": "05_音频/audio_bubble.mp3",
+    "bytes": 1436
+  },
+  {
+    "name": "audio_dice_result",
+    "logical_path": "audio/audio_dice_result",
+    "uuid": "53c80a74-5f96-4d5f-85c9-1d5e16a4329e",
+    "output": "05_音频/audio_dice_result.mp3",
+    "bytes": 5180
+  },
+  {
+    "name": "audio_float",
+    "logical_path": "audio/audio_float",
+    "uuid": "90c097b6-bf0d-48ae-82bf-d36f12172331",
+    "output": "05_音频/audio_float.mp3",
+    "bytes": 8177
+  },
+  {
+    "name": "audio_hurray",
+    "logical_path": "audio/audio_hurray",
+    "uuid": "b120e2c8-de7a-408d-b645-2be36f001d3c",
+    "output": "05_音频/audio_hurray.mp3",
+    "bytes": 10952
+  },
+  {
+    "name": "audio_background",
+    "logical_path": "audio/audio_background",
+    "uuid": "cb2a3bfc-2bd2-4868-9f9e-a8392f1a83e9",
+    "output": "05_音频/audio_background.mp3",
+    "bytes": 377084
+  },
+  {
+    "name": "audio_dice",
+    "logical_path": "audio/audio_dice",
+    "uuid": "e1c8c90d-b91f-4c0a-8085-f02e711d6ddb",
+    "output": "05_音频/audio_dice.mp3",
+    "bytes": 18213
+  },
+  {
+    "name": "audio_round",
+    "logical_path": "audio/audio_round",
+    "uuid": "e272b8db-26f9-45f1-b4a1-8d920b5a2d03",
+    "output": "05_音频/audio_round.mp3",
+    "bytes": 6272
+  },
+  {
+    "name": "audio_scroll",
+    "logical_path": "audio/audio_scroll",
+    "uuid": "e5177077-01e5-43da-a4be-c39c617f995b",
+    "output": "05_音频/audio_scroll.mp3",
+    "bytes": 2528
+  },
+  {
+    "name": "audio_walk",
+    "logical_path": "audio/audio_walk",
+    "uuid": "f432272f-7e35-441d-aa9e-e811f2e8e3ec",
+    "output": "05_音频/audio_walk.mp3",
+    "bytes": 8021
+  }
+]

@@ -1,0 +1,48 @@
+map $http_upgrade $connection_upgrade {
+    default upgrade;
+    '' close;
+}
+server {
+    listen 80;
+    server_name _;
+    client_max_body_size ${CLIENT_MAX_BODY_SIZE};
+    root /usr/share/nginx/html;
+    index index.html;
+
+    # Docker DNS：后端容器更换 IP 后代理无需重启。
+    resolver 127.0.0.11 valid=10s ipv6=off;
+    set $gateway ${GATEWAY_UPSTREAM};
+    location = /ws/game {
+        proxy_pass $gateway$request_uri;
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection $connection_upgrade;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Real-IP $remote_addr;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_connect_timeout 10s;
+        proxy_send_timeout 120s;
+        proxy_read_timeout 120s;
+        proxy_buffering off;
+    }
+    location = /config.js {
+        add_header Cache-Control "no-store" always;
+        try_files $uri =404;
+    }
+    location = /index.html {
+        add_header Cache-Control "no-store";
+    }
+    location /assets/ {
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+        try_files $uri =404;
+    }
+    location ~* \.(js|css|png|jpe?g|gif|ico|svg|webp|woff2?|ttf|map)$ {
+        expires 30d;
+        try_files $uri =404;
+    }
+    location / {
+        try_files $uri $uri/ /index.html;
+    }
+}
