@@ -13,3 +13,21 @@ tests
 
 # 原始素材包只用于来源核对，运行资源已精选到 public/game-assets。
 Hunao_Sports_Festival_4.26.2
+
+# Credentials and diagnostic exports must never enter the image build context.
+**/.env
+**/.env.*
+**/.envrc
+**/.credentials
+**/.secrets
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*.jks
+**/*.keystore
+**/id_rsa
+**/id_ed25519
+**/*.dump
+**/*.sql.gz
+**/*.hprof

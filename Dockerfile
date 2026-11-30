@@ -1,6 +1,6 @@
 # 构建上下文：sports-meet-front 仓库根目录
-ARG NODE_IMAGE=node:24.14-alpine
-ARG NGINX_IMAGE=nginx:1.28.2-alpine
+ARG NODE_IMAGE=crpi-v2fmzydhnzmlpzjc.cn-shanghai.personal.cr.aliyuncs.com/machenkai/node:24.14-alpine
+ARG NGINX_IMAGE=crpi-v2fmzydhnzmlpzjc.cn-shanghai.personal.cr.aliyuncs.com/machenkai/nginx:1.28.2-alpine
 
 FROM ${NODE_IMAGE} AS frontend-build
 WORKDIR /app
